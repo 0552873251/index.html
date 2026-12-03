@@ -96,53 +96,7 @@
         <div class="main-date">Sunday, 06 December 2026</div>
         <div class="hijri-date">25th Jamadi-ul-Akhir 1448 Hijri</div>
       </div>
-    </section    <!-- Celebrations Section with Nikah, Wedding Dinner, Duas, and Footer -->
-    <<section id="events" class="section-card">
-  ...
-</section>
-  ...
-</section>
-">
-  ...
-</section>
--card">
-      <h2 class="section-title" style="color: var(--emerald-dark);">Celebrations</h2>
-      <p style="font-size: 0.92rem; color: var(--text-muted);">Two blessed gatherings · Karimnagar</p>
-      <!-- Event items, Duas, Footer, Navigation, and Countdown JS logic follow below -->
-      <!-- [See full implementation in the source code file] -->
     </section>
-
-    <!-- Navigation & Countdown Script -->
-    <nav class="bottom-nav">
-      <a href="#invite">Invite</a>
-      <a href="#countdown">Countdown</a>
-      <a href="#events">Events</a>
-    </nav>
-
-    <script>
-      const weddingDate = new Date("2026-12-06T18:00:00+05:30").getTime();
-      function updateCountdown() {
-        const now = new Date().getTime();
-        const diff = weddingDate - now;
-        if (diff <= 0) return;
-        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-        const s = Math.floor((diff % (1000 * 60)) / 1000);
-        document.getElementById("days").innerText = String(d).padStart(2, '0');
-        document.getElementById("hours").innerText = String(h).padStart(2, '0');
-        document.getElementById("mins").innerText = String(m).padStart(2, '0');
-        document.getElementById("secs").innerText = String(s).padStart(2, '0');
-      }
-      setInterval(updateCountdown, 1000);
-      updateCountdown();
-      function downloadCalendar() {
-        // Generates and downloads the .ics calendar file for the event
-      }
-    </script>
-  </body>
-</html>
->
     <section id="countdown" class="countdown-section">
       <h2 class="section-title">Counting the Days</h2>
       <p style="font-size: 0.9rem; color: var(--gold-light);">until the Nikah ceremony</p>
